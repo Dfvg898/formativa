@@ -1,0 +1,64 @@
+/* apply a natural box layout model to all elements, but allowing components to change */
+html {
+  font-size: 62.5%;
+  box-sizing: border-box;
+}
+
+*,
+*:before,
+*:after {
+  box-sizing: inherit;
+}
+
+header {
+    background-color: #465B75;
+    color: white;
+    size: 150rem;
+    display: flex;
+    justify-content: space-between;
+    padding-left: 20rem;
+    padding-right: 20rem;
+    
+
+}
+header nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.5rem;
+    margin: 1rem ;
+}
+header nav {
+    margin-top: 1rem;
+}
+.marca h1{
+    font-size: 2.5rem;
+
+}
+.marca img {
+    width: 25rem;
+    padding-bottom: 10rem;
+}
+
+.contenedor-principal {
+    background-color: #DEE9F7;
+    display: flex;
+}
+.menu-lateral {
+    background-color: #ffffff;
+    border: 1px solid #6A6F75;
+    margin: 2rem;
+    padding: 2rem;
+}
+a {
+    text-decoration: none;
+    color: black;
+}
+.precio {
+    color: #ff6347;
+    font-weight: bold;
+    font-size: 3rem
+    
+}
+span {
+    font-weight: bold;
+}
